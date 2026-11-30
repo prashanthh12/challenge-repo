@@ -1,23 +1,21 @@
 class Sol
 {
-    public void rec(int n)
+    public void rec(int num)
     {
-        if(n==0)
+        if(num==0)
         {
-            return ;
-        } 
-        
-        rec(n-1);
-        System.out.println(n);
-        
-        
+            return;
+        }
+        rec(num-1);
+        System.out.println(num);
     }
 }
 class Rec
 {
-    public static void main(String args[])
+    public static void main(String[] args)
     {
-        Sol s=new Sol();
-       s.rec(7);
+        Sol sl=new Sol();
+        int no=7;
+        sl.rec(no);
     }
 }
