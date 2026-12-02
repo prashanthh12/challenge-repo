@@ -1,7 +1,7 @@
 import java.util.Arrays;
 class Sol
 {
-    public int[] isSort(int[] arr)
+    public int [] selSort(int[] arr)
     {
         int n=arr.length;
         for(int i=0;i<n-1;i++)
@@ -13,7 +13,6 @@ class Sol
                 {
                     min=j;
                 }
-
             }
             int temp=arr[i];
             arr[i]=arr[min];
@@ -26,10 +25,9 @@ class Sel
 {
     public static void main(String[] args)
     {
-        Sol sort=new Sol();
-        int arr[]={5,3,8,2,4};
-        int[] sels=sort.isSort(arr);
-        
-        System.out.println("Sorted Array:" + Arrays.toString(sels));
+        Sol s=new Sol();
+        int arr[]={3,6,7,1,2,5};
+        int ans[]=s.selSort(arr);
+        System.out.println("Sorted Array:"+Arrays.toString(ans));
     }
 }
