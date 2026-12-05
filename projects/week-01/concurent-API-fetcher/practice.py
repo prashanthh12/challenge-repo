@@ -20,7 +20,7 @@ async def fetch_with_retry(retries=2):
             if attempt< retries:
                 delay=2**attempt
                 await asyncio.sleep(delay)
-    return {"success":False,"error":"Maximun attempt reached"}
+    return {"success":False,"error":"Maximun attempt reached"}                                                                          
 async def main(): 
     start=time.perf_counter()
     result=await fetch_with_retry()

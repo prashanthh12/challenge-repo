@@ -1,14 +1,12 @@
-async function fetchData(url){
-    const response=await fetch(url);
-    if(!response.ok)
-    {
-        throw new Error(`HTTP:${response.status}`);
-    }
-    const data=await response.json();
-    return data;
+function download(callback){
+    console.log("Download Started");
+    setTimeout(()=>{
+        console.log("Download Completed");
+        callback();
+    },2000
+    );
 }
-async function main(){
-    const result=await fetchData("https://jsonplaceholder.typicode.com/posts/1");
-    console.log(result);
-}
-main();
+download(()=>{
+    console.log("Opening download file");
+});
+console.log("Downloading other work");
