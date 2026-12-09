@@ -1,9 +1,25 @@
 const  promise=new Promise((resolve,reject)=>{
+    const success=false;
     setTimeout(()=>{
-        resolve("Download completed");
+        if(success)
+        {
+            resolve("Download completed");
+
+        }
+        else
+        {
+            reject(new Error("Download failed"));
+        }
+            
     },2000);
 });
 promise.then(result=>{
     console.log(result);
-});
-console.log("Program continues");
+})
+.catch(error=>{
+    console.log(error.message);
+}
+).finally(()=>{
+    console.log("Operation finished");
+}
+);
