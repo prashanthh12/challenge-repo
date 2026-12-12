@@ -10,3 +10,11 @@ class Sol
         return result;
     }
 }
+class Single
+{
+    public static void main(String[] args)
+    {
+        Sol sl=new Sol();
+        int 
+    }
+}
